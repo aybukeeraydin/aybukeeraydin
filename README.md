@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=190&section=header&text=Ayb%C3%BCke%20Eray%C4%B1n&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%C2%B7%20AI%20(LLM%20%26%20RAG)&descAlignY=58&descSize=18" alt="Aybüke Eraydın banner" />
+  <img src="banner.svg"
 </p>
 
 <p align="center">
